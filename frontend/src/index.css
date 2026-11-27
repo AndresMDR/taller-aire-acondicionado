@@ -1,0 +1,57 @@
+:root {
+  /* Marca Thermo Refrigeración */
+  --azul: #1e4fc2;
+  --azul-oscuro: #153a94;
+  --azul-claro: #e8eefb;
+  --verde: #2fae4f;
+  --verde-claro: #e6f6ea;
+
+  /* Neutros */
+  --fondo: #f4f7fc;
+  --tarjeta: #ffffff;
+  --texto: #14203a;
+  --texto-suave: #5b6b8c;
+  --borde: #e1e8f5;
+
+  /* Estados de garantía */
+  --vigente: #0e9f6e;
+  --vigente-fondo: #ddf5ec;
+  --por-vencer: #b45309;
+  --por-vencer-fondo: #fef0d6;
+  --vencida: #dc2626;
+  --vencida-fondo: #fde8e8;
+  --sin-garantia: #64748b;
+  --sin-garantia-fondo: #eef1f6;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: 'Plus Jakarta Sans Variable', system-ui, sans-serif;
+  background: var(--fondo);
+  color: var(--texto);
+  -webkit-font-smoothing: antialiased;
+}
+
+#root {
+  min-height: 100dvh;
+}
+
+button,
+input {
+  font: inherit;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}

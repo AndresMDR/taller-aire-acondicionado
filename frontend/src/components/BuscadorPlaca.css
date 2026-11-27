@@ -1,0 +1,72 @@
+.buscador {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin: -32px 16px 0;
+  padding: 8px 8px 8px 16px;
+  background: var(--tarjeta);
+  border: 1px solid var(--borde);
+  border-radius: 20px;
+  box-shadow: 0 12px 32px rgba(21, 58, 148, 0.18), 0 2px 6px rgba(21, 58, 148, 0.08);
+  transition: box-shadow 0.2s, border-color 0.2s;
+}
+
+.buscador:focus-within {
+  border-color: var(--azul);
+  box-shadow: 0 12px 32px rgba(30, 79, 194, 0.25), 0 0 0 4px rgba(30, 79, 194, 0.12);
+}
+
+.buscador__icono {
+  flex-shrink: 0;
+  color: var(--texto-suave);
+}
+
+.buscador__campo {
+  flex: 1;
+  min-width: 0;
+  padding: 10px 0;
+  border: 0;
+  outline: 0;
+  background: transparent;
+  color: var(--texto);
+  font-size: 1.05rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+}
+
+.buscador__campo::placeholder {
+  color: #9aa7c2;
+  font-weight: 500;
+  letter-spacing: 0;
+}
+
+.buscador__boton {
+  display: grid;
+  place-items: center;
+  min-width: 88px;
+  height: 46px;
+  padding: 0 18px;
+  border: 0;
+  border-radius: 14px;
+  background: linear-gradient(135deg, var(--azul), var(--azul-oscuro));
+  color: #fff;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.buscador__boton:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.girar {
+  animation: girar 0.9s linear infinite;
+}
+
+@keyframes girar {
+  to {
+    transform: rotate(360deg);
+  }
+}

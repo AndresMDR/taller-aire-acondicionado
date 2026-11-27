@@ -1,0 +1,79 @@
+.cifras {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+}
+
+.cifra {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  min-width: 0;
+  padding: 14px;
+  background: var(--tarjeta);
+  border: 1px solid var(--borde);
+  border-radius: 20px;
+  box-shadow: 0 6px 18px rgba(21, 58, 148, 0.05);
+}
+
+.cifra__icono {
+  display: grid;
+  place-items: center;
+  width: 36px;
+  height: 36px;
+  border-radius: 12px;
+  background: var(--azul-claro);
+  color: var(--azul);
+}
+
+.cifra__valor {
+  margin: 0;
+  font-size: 1.5rem;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  font-variant-numeric: tabular-nums;
+  line-height: 1.1;
+}
+
+.cifra__nombre {
+  margin: 2px 0 0;
+  color: var(--texto-suave);
+  font-size: 0.82rem;
+  font-weight: 500;
+}
+
+.cifra--verde .cifra__icono {
+  background: var(--vigente-fondo);
+  color: var(--vigente);
+}
+
+.cifra--verde .cifra__valor {
+  color: var(--vigente);
+}
+
+.cifra--total {
+  grid-column: 1 / -1;
+  flex-direction: row;
+  align-items: center;
+  gap: 14px;
+  color: #fff;
+  background: linear-gradient(135deg, var(--azul) 0%, var(--azul-oscuro) 100%);
+  border: 0;
+  box-shadow: 0 12px 28px rgba(30, 79, 194, 0.28);
+}
+
+.cifra--total .cifra__icono {
+  width: 44px;
+  height: 44px;
+  background: rgba(255, 255, 255, 0.18);
+  color: #fff;
+}
+
+.cifra--total .cifra__nombre {
+  margin: 0 0 4px;
+  color: rgba(255, 255, 255, 0.8);
+}
+
+.cifra__valor--grande {
+  font-size: 1.85rem;
+}
